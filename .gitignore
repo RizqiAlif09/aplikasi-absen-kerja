@@ -13,3 +13,7 @@ build/
 .flutter-plugins-dependencies
 android/local.properties
 ios/Flutter/.last_build_id
+
+# Local agent skills
+/.agents/skills/
+/skills-lock.json
